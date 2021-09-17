@@ -1,1 +1,8 @@
-Welcome to the CRUVI wiki!
+Please look into 
+
+docs
+CAD/Altium
+
+folders for updated information and projects.
+
+
